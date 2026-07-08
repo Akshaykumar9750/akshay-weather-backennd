@@ -9,7 +9,7 @@ The application fetches real-time weather and forecast data from WeatherAPI and 
 
 ### Backend URL
 
-https://akshay-weather-backennd.onrender.com
+[https://akshay-weather-backennd.onrender.com](https://akshay-weather-frontend.vercel.app/)
 
 ##  Tech Stack
 

@@ -47,6 +47,7 @@ GET /weather?city=Delhi
 GET /weather/forecast?city=Delhi&days=3
 
 
+
 ##  Architecture
 
 Client
